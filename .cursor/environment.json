@@ -1,0 +1,8 @@
+{
+  "name": "usenix26 paper review",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "user": "ubuntu",
+  "install": "./scripts/fetch-papers.sh"
+}
