@@ -1,0 +1,20 @@
+Source: 7 Pixel 10 Pro Fold HLG clips from the shared album (1080x1920, midday).
+Grade: HLG->SDR mobius (no highlight desat), light vibrance, cyan/blue lift
+on water and sky. Meant to look like the day, not a filter. The first pass
+used hable+desat and pulled blue out — that wash is gone.
+
+bodyboarder-and-mom.mp4
+  vid_00 0.0-2.8s  yellow board + mom in striped top at the waterline
+  vid_05 4.0-11.8s boy riding a wave into the sand
+
+little-one-jumping.mp4
+  vid_00 3.0-6.1s  toddler between blue-hat mom/aunt and white-cap mom/aunt
+  vid_04 5.0-8.3s  same pair lifting her over a wave
+  vid_05 0.0-3.6s  group around the jump
+
+whole-group.mp4
+  vid_00 8.4-11.6s cluster in the surf, arms up
+  vid_01 28.0-33.2s wider family in the water
+
+highlight-midday-grade.mp4
+  group establish -> boarder+mom -> ride -> jumps -> group finale (~29s)
