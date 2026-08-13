@@ -1,5 +1,7 @@
 Source: 7 Pixel 10 Pro Fold HLG clips from the shared album (1080x1920, midday).
-Grade: HLG->SDR hable tonemap, slight warmth, highlight pull-down, +sat/+contrast.
+Grade: HLG->SDR mobius (no highlight desat), light vibrance, cyan/blue lift
+on water and sky. Meant to look like the day, not a filter. The first pass
+used hable+desat and pulled blue out — that wash is gone.
 
 bodyboarder-and-mom.mp4
   vid_00 0.0-2.8s  yellow board + mom in striped top at the waterline
